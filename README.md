@@ -1,5 +1,4 @@
-[!IMPORTANT]
-NOT TECHNICALLY DEPRECATED BY **[FuzziPeripherals](https://github.com/MrFuzzihead/FuzziPeripherals)**, BUT PERIPHERALS++ IS ARCHIVED SO THE NEED FOR THIS MOD IS ALSO ARCHIVED
+# NOT TECHNICALLY DEPRECATED BY **[FuzziPeripherals](https://github.com/MrFuzzihead/FuzziPeripherals)**, BUT PERIPHERALS++ IS ARCHIVED SO THE NEED FOR THIS MOD IS ALSO ARCHIVED
 
 # CollectiveFramework
 
